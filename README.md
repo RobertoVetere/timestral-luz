@@ -7,16 +7,16 @@ Cada día, un GitHub Action predice los 24 precios horarios del día siguiente d
 ## Marcador
 
 <!-- SCOREBOARD:START -->
-**Días puntuados:** 27 (del 2026-11-07 al 2026-12-06). Precio medio real en el periodo: 165.9 €/MWh.
+**Días puntuados:** 28 (del 2026-11-07 al 2026-12-07). Precio medio real en el periodo: 168.1 €/MWh.
 
 |                                            |   Error medio (€/MWh) |   RMSE |   Sesgo |   Batería: % de lo ideal |   Cobertura 80% |   Días que gana |
 |:-------------------------------------------|----------------------:|-------:|--------:|-------------------------:|----------------:|----------------:|
-| Timestral + previsión eólica/solar/demanda |                 24.42 |  29.58 |   -1.29 |                    92.5  |            0.78 |              11 |
-| Timestral + previsiones + gas y generación |                 24.61 |  30    |   -2.28 |                    92.49 |            0.79 |               5 |
-| Timestral (solo precios)                   |                 33.8  |  40.31 |   -6.67 |                    92.97 |            0.73 |               4 |
-| Regresión ridge (referencia entrenada)     |                 34.4  |  41.9  |   -1.82 |                    81.91 |          nan    |               2 |
-| Repetir precios de hoy                     |                 49.99 |  58.03 |    0.07 |                    72.16 |          nan    |               5 |
-| Mismo día semana pasada                    |                 73.75 |  81.19 |    2.85 |                    83.56 |          nan    |               0 |
+| Timestral + previsión eólica/solar/demanda |                 23.93 |  29    |   -1.44 |                    92.6  |            0.78 |              11 |
+| Timestral + previsiones + gas y generación |                 24.07 |  29.36 |   -2.32 |                    92.59 |            0.79 |               5 |
+| Timestral (solo precios)                   |                 32.86 |  39.21 |   -6.29 |                    93.06 |            0.73 |               5 |
+| Regresión ridge (referencia entrenada)     |                 33.66 |  41.02 |   -2.16 |                    82.07 |          nan    |               2 |
+| Repetir precios de hoy                     |                 48.94 |  56.76 |   -0.47 |                    72.32 |          nan    |               5 |
+| Mismo día semana pasada                    |                 71.5  |  78.79 |    2.86 |                    83.5  |          nan    |               0 |
 
 ![Error acumulado](results/scoreboard.png)
 <!-- SCOREBOARD:END -->
