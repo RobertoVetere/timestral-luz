@@ -7,16 +7,16 @@ Cada día, un GitHub Action predice los 24 precios horarios del día siguiente d
 ## Marcador
 
 <!-- SCOREBOARD:START -->
-**Días puntuados:** 31 (del 2026-11-07 al 2026-12-14). Precio medio real en el periodo: 171.8 €/MWh.
+**Días puntuados:** 32 (del 2026-11-07 al 2026-12-15). Precio medio real en el periodo: 173.2 €/MWh.
 
 |                                            |   Error medio (€/MWh) |   RMSE |   Sesgo |   Batería: % de lo ideal |   Cobertura 80% |   Días que gana |
 |:-------------------------------------------|----------------------:|-------:|--------:|-------------------------:|----------------:|----------------:|
-| Timestral + previsión eólica/solar/demanda |                 22.73 |  27.58 |   -1.76 |                    92.54 |            0.79 |              12 |
-| Timestral + previsiones + gas y generación |                 22.78 |  27.8  |   -2.71 |                    92.53 |            0.79 |               6 |
-| Timestral (solo precios)                   |                 30.89 |  36.89 |   -6.59 |                    92.98 |            0.74 |               5 |
+| Timestral + previsión eólica/solar/demanda |                 22.38 |  27.16 |   -1.71 |                    92.52 |            0.78 |              12 |
+| Timestral + previsiones + gas y generación |                 22.42 |  27.37 |   -2.66 |                    92.52 |            0.79 |               6 |
+| Timestral (solo precios)                   |                 30.24 |  36.1  |   -6.23 |                    92.96 |            0.75 |               5 |
 | Regresión ridge (referencia entrenada)     |                 33.15 |  40.37 |   -2.98 |                    82.23 |          nan    |               2 |
-| Repetir precios de hoy                     |                 45.73 |  53.05 |   -1.21 |                    72.9  |          nan    |               5 |
-| Mismo día semana pasada                    |                 65.9  |  72.71 |    3.4  |                    83.97 |          nan    |               1 |
+| Repetir precios de hoy                     |                 44.56 |  51.69 |   -1.05 |                    73.11 |          nan    |               6 |
+| Mismo día semana pasada                    |                 64.2  |  70.92 |    3.13 |                    84.06 |          nan    |               1 |
 
 ![Error acumulado](results/scoreboard.png)
 <!-- SCOREBOARD:END -->
